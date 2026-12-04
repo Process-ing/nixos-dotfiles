@@ -21,7 +21,7 @@
         powerManagement.enable = false;
 
         # Enables open source kernel module usage
-        open = false;
+        open = true;
 
         nvidiaSettings = true;
         package = config.boot.kernelPackages.nvidiaPackages.stable;
