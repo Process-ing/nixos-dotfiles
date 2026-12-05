@@ -18,7 +18,6 @@
       autorandr
       arandr
       catppuccin
-      chromium
       dconf
       discord
       distrobox-path
