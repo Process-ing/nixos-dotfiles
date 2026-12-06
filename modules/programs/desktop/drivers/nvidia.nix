@@ -12,6 +12,8 @@
 
       # Load NVIDIA drivers
       services.xserver.videoDrivers = [ "nvidia" ];
+
+      services.displayManager.generic.environment.LD_LIBRARY_PATH = "/run/opengl-driver/lib";
      
       hardware.nvidia = {
         modesetting.enable = true;
