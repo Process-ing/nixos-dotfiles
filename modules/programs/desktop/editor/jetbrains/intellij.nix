@@ -4,9 +4,9 @@
   flake.modules.homeManager.intellij =
     { lib, pkgs, ... }:
     let
-      inherit (pkgs.jetbrains) idea;
+      intellij = pkgs.intellij-idea;
 
-      plugins = inputs.nix-jetbrains-plugins.lib.pluginsForIde pkgs idea [
+      plugins = inputs.nix-jetbrains-plugins.lib.pluginsForIde pkgs intellij [
         "com.github.catppuccin.jetbrains"
         "com.github.catppuccin.jetbrains_icons"
         "com.github.copilot"
@@ -15,7 +15,7 @@
     in
     {
       home.packages = [
-        (pkgs.jetbrains.plugins.addPlugins idea (lib.attrValues plugins))
+        (pkgs.jetbrains.plugins.addPlugins intellij (lib.attrValues plugins))
       ];
     };
 }
