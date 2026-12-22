@@ -3,8 +3,8 @@
 {
   config.flake.lib =
     let
-      mkWifiId = ssid: builtins.replaceStrings [ " " ] [ "-" ] (lib.toLower ssid);
-      mkWifiPassVar = ssid: "$" + (builtins.replaceStrings [ " " ] [ "_" ] (lib.toUpper ssid));
+      mkWifiId = ssid: builtins.replaceStrings [ " " "_" ] [ "-" "-" ] (lib.toLower ssid);
+      mkWifiPassVar = ssid: "$" + (builtins.replaceStrings [ " " "-" ] [ "_" "_" ] (lib.toUpper ssid));
     in
     {
       # Create a standard secure Wi-Fi profile
