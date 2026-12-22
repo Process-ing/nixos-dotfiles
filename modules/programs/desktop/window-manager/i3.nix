@@ -70,7 +70,7 @@
               workspace = "2";
             }
             {
-              output = "HDMI-1-1";
+              output = "HDMI-1-0";
               workspace = "2";
             }
           ];
