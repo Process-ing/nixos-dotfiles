@@ -65,10 +65,10 @@
               output = "eDP-1";
               workspace = "1";
             }
-            {
-              output = "DP-1-1";
-              workspace = "2";
-            }
+            # {
+            #   output = "DP-1-1";
+            #   workspace = "2";
+            # }
             {
               output = "HDMI-1-0";
               workspace = "2";
