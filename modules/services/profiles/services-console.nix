@@ -4,6 +4,7 @@
   flake.modules.nixos.services-console = {
     imports = with self.modules.nixos; [
       borg
+      logitech
       network
       podman
       powersaving
