@@ -29,6 +29,7 @@
       nemo
       pavucontrol
       picom
+      qbittorrent
       slack
       specs
       vscode
