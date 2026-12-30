@@ -13,6 +13,9 @@
 
       # Opacity
       inactiveOpacity = 0.7; # Opacity of inactive windows
+      opacityRules = [
+        "100:fullscreen" # Fullscreen windows should be fully opaque
+      ];
 
       # Corners
       settings.corner-radius = 15;
